@@ -22,3 +22,5 @@
 @media(max-width:600px){.hero{padding:27px 12px 23px;gap:0}.hero-copy .eyebrow{font-size:7px;margin-bottom:10px}.hero h1{font-size:clamp(20px,6vw,29px)}.hero .hero-note{font-size:8px;margin-top:7px}.scene-wrap{width:100%;min-height:0;aspect-ratio:800/610;margin:0 auto}.scene-bottom{left:11%;right:11%;font-size:6px}.scroll-cue{font-size:11px;margin-top:5px}.apple-label{font-size:8px}.apple-projects .apple-label,.apple-showreel .apple-label{font-size:6px}}
 @media(max-width:600px){.apple-link{transform:scale(1.2);transform-box:fill-box;transform-origin:center}.apple-label{font-size:10px}.apple-projects .apple-label,.apple-showreel .apple-label{font-size:8px}}
 @media(max-width:600px){.scene-bottom{display:none}.scroll-cue{margin-top:28px}.apple-link{transform:scale(1.4)}.apple-label{font-size:12px}.apple-projects .apple-label,.apple-showreel .apple-label{font-size:10px}}
+.apple-link{transform:none!important}.apple-visual{transform-box:fill-box;transform-origin:center;transition:transform .16s ease}
+@media(max-width:600px){.apple-visual{transform:scale(1.4)}}
